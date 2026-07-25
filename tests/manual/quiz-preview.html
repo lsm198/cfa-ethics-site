@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>quiz.js preview</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body>
+  <div class="page" id="root"></div>
+  <script type="module">
+    import { renderQuiz } from "../../js/quiz.js";
+
+    const fixture = [
+      {
+        id: "preview-001",
+        stem_en: "Which of the following statements most likely reflects one of the six components of the CFA Code of Ethics? Candidates must:",
+        choices_en: [
+          "A. place the integrity of the investment profession above their own interests.",
+          "B. promote the viability of the global capital markets for their employer's benefit.",
+          "C. ignore unprofessional conduct displayed by others within the profession.",
+        ],
+        answer: "A",
+        explanation_en: "Correct because CFA charterholders and candidates must place the integrity of the investment profession and the interests of clients above their own personal interests.",
+        explanation_zh: "道德准则六要素之一:将投资职业的诚信和客户利益置于自身利益之上。",
+      },
+    ];
+    renderQuiz(document.getElementById("root"), fixture, "preview");
+  </script>
+</body>
+</html>

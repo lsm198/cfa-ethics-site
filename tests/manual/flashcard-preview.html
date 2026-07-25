@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>flashcard.js preview</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body>
+  <div class="page" id="root"></div>
+  <script type="module">
+    import { renderFlashcards } from "../../js/flashcard.js";
+
+    const fixture = [
+      { front_en: "What are the three necessary features of a \"profession\"?", back_zh: "专门知识技能 + 服务他人 + 共同遵守的道德准则" },
+      { front_en: "Priority order when client, employer, and self interests conflict?", back_zh: "Client > Employer > Self" },
+    ];
+    renderFlashcards(document.getElementById("root"), fixture, "preview");
+  </script>
+</body>
+</html>
