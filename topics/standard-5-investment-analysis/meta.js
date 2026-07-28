@@ -24,6 +24,26 @@ window.TOPIC_META = {
     {
       "term_en": "Investment process",
       "meaning_zh": "投资流程"
+    },
+    {
+      "term_en": "Quantitatively Oriented Models",
+      "meaning_zh": "量化导向模型"
+    },
+    {
+      "term_en": "Third-Party Research",
+      "meaning_zh": "第三方研究(依赖他人完成的二手研究)"
+    },
+    {
+      "term_en": "Ex Ante Basis",
+      "meaning_zh": "事前判断标准(以决策当时已知的信息为准,而非事后倒推)"
+    },
+    {
+      "term_en": "External Advisers",
+      "meaning_zh": "外部顾问/外部管理人"
+    },
+    {
+      "term_en": "Property of the Firm",
+      "meaning_zh": "记录归属雇主(firm)所有"
     }
   ],
   "mnemonics": [
@@ -44,6 +64,10 @@ window.TOPIC_META = {
     {
       "term_en": "V(C) Record Retention",
       "explain_zh": "会员/候选人应保存支撑其投资分析/建议/行动的相关记录,作为客户和雇主的共同财产;CFA协会建议至少保存7年(以当地法律法规孰严为准)。没有记录支持的建议,在事后审查中视为不合规。"
+    },
+    {
+      "term_en": "Group Research Reports",
+      "explain_zh": "集体署名的团队研究报告代表整个小组的共识结论,并不必然等同于每位署名会员的个人观点;只要该共识结论具备合理且充分的依据、独立客观,即使个人不同意,也无需要求将姓名从报告中撤下(dissociate)。"
     }
   ],
   "flashcards": [
@@ -54,6 +78,30 @@ window.TOPIC_META = {
     {
       "front_en": "How long does CFA Institute recommend retaining records?",
       "back_zh": "至少7年(以当地法规更严格的规定为准)"
+    }
+  ],
+  "analogies_zh": [
+    {
+      "title_zh": "医生看病三部曲",
+      "content_zh": "医生给病人看病:先做检查、化验(V(A)尽职调查,不能听病人一面之词或道听途说就下结论);然后如实告知患者哪些是\"检查结果显示\"的事实、哪些是\"我个人判断可能是\"的推测,并说明诊断方法本身的局限性(V(B)区分事实与观点、披露投资过程的特征与局限);最后按规定保存病历多年以备日后核查(V(C)记录保存)。三步环环相扣,任何一步缺失都可能构成执业问题。"
+    },
+    {
+      "title_zh": "选装修队看资质,不能只听广告",
+      "content_zh": "找装修队时,不能只看对方的广告宣传就签合同,而要核实营业执照、查看以往施工案例、了解投诉记录——这正对应V(A)要求对外部顾问/管理人(external advisers)采用标准化尽职评估准则,而不是仅凭对方自我推荐就采纳其研究或服务。"
+    }
+  ],
+  "connections": [
+    {
+      "topic_id": "standard-3-duties-clients",
+      "note_zh": "V(A)要求投资建议有合理且充分的依据,这与III(C)适当性(Suitability)常被同时考察:前者关注\"这个建议本身站不站得住脚\",后者关注\"这个建议是否适合这位具体客户\",两者容易在同一案例中被同时测试。"
+    },
+    {
+      "topic_id": "standard-2-integrity-markets",
+      "note_zh": "V(A)允许依赖第三方/二手研究,但如果所依赖的信息实际上掺杂了重大非公开信息(MNPI),就会触及准则II关于内幕消息和拼图理论(mosaic theory)边界的规定,两者常在\"这份研究能不能用\"的场景中交织出现。"
+    },
+    {
+      "topic_id": "standard-4-duties-employers",
+      "note_zh": "V(C)规定离职后不得凭记忆或前雇主资料重建工作记录,这与准则IV对雇主的忠诚义务(不得带走或使用雇主的机密材料)相互呼应,两者都出现在\"员工跳槽\"这一高频考点情境中。"
     }
   ]
 };

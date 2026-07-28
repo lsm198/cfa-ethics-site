@@ -63,5 +63,25 @@ window.TOPIC_META = {
       "front_en": "What triggers a CFA Institute Professional Conduct Program inquiry?",
       "back_zh": "年度自我披露声明、监考人报告、社交媒体监测到的考试机密信息泄露等"
     }
+  ],
+  "analogies_zh": [
+    {
+      "title_zh": "公司价值观 vs 员工行为手册",
+      "content_zh": "道德准则(Code of Ethics)就像一家公司挂在墙上的核心价值观宣言——寥寥几条、原则性强、几乎不涉及具体操作(\"把客户利益放在第一位\"\"做事要专业诚信\");职业行为准则(Standards of Professional Conduct)则像那本厚厚的员工行为手册,按章节把\"能做什么、不能做什么\"拆解成7大类具体规则。价值观宣言回答\"我们信奉什么\",行为手册回答\"具体该怎么做、犯了错怎么处理\",两者搭配才构成一套完整的职业操守体系。"
+    }
+  ],
+  "connections": [
+    {
+      "topic_id": "ethics-trust",
+      "note_zh": "先理解\"为什么投资行业格外依赖信任、需要一套职业道德来维系\"这一根本动机,再看这里把动机落地成道德准则六要素与职业行为准则七大类的具体条文,逻辑上是一脉相承的。"
+    },
+    {
+      "topic_id": "standard-1-professionalism",
+      "note_zh": "这里介绍的职业行为准则七大类中的第I类(Professionalism),在那一节被展开为知识掌握、独立客观、不当行为等具体子准则。"
+    },
+    {
+      "topic_id": "standard-7-responsibilities",
+      "note_zh": "这里提到的PCP信息来源(年度声明、监考报告、社交媒体监测)与会员/考生对准则本身的遵守义务,是第VII类\"作为CFA会员/考生的责任\"中具体展开的内容。"
+    }
   ]
 };

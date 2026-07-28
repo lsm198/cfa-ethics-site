@@ -40,6 +40,10 @@ window.TOPIC_META = {
     {
       "term_en": "VI(C) Referral Fees",
       "explain_zh": "因推荐客户或业务而从第三方获得报酬或好处,必须向雇主、客户披露该安排的存在及性质——不要求披露具体金额,但要让对方知道存在这种可能影响独立性的安排。"
+    },
+    {
+      "term_en": "Beneficial Ownership",
+      "explain_zh": "受益所有权:只要会员/候选人对某证券或投资拥有直接或间接的经济利益(pecuniary interest)、有权投票或指示投票、或有权处置或指示处置该证券/投资,就构成受益所有,即使账户名义上不属于本人(如家庭账户)。"
     }
   ],
   "flashcards": [
@@ -50,6 +54,30 @@ window.TOPIC_META = {
     {
       "front_en": "Does VI(C) require disclosing the exact amount of a referral fee?",
       "back_zh": "不需要具体金额,但必须披露该转介安排的存在"
+    }
+  ],
+  "analogies_zh": [
+    {
+      "title_zh": "交易优先顺序 = 顾客先结账,店主自己不能插队",
+      "content_zh": "VI(B)就像一家店的规矩:店主自己想买的东西,不能插在排队结账的顾客前面先拿走,也不能借着\"轮流服务\"的名义让自己经常抢在顾客之前成交。哪怕店主和顾客买的是同一款商品(共同持仓不违规),结账顺序也必须是顾客优先、店主殿后。"
+    },
+    {
+      "title_zh": "转介费 = 中介带看要说清楚自己拿不拿佣金",
+      "content_zh": "VI(C)就像房产中介把客户介绍给贷款经理:即使中介和贷款经理之间没有现金往来、只是\"人情往来、以后互相还\",只要存在这种互相介绍客户的安排,中介也必须提前告诉客户\"我和这位贷款经理有互相介绍客户的关系\",而不需要说出具体值多少钱——重点是让客户知道这层关系存在,自己判断这个推荐是否够独立客观。"
+    }
+  ],
+  "connections": [
+    {
+      "topic_id": "standard-4-duties-employers",
+      "note_zh": "VI(C) Referral Fees要求披露因转介客户获得的第三方报酬,这与IV(B) Additional Compensation Arrangements(额外报酬安排)要求会员在接受可能与雇主利益冲突的额外报酬前须获得雇主书面同意,是同一类\"外部利益影响独立性\"问题在对雇主和对客户两个方向上的对应要求。"
+    },
+    {
+      "topic_id": "standard-1-professionalism",
+      "note_zh": "VI(A) Disclosure of Conflicts要求披露可能损害独立客观性的重大利益冲突,这与I(B) Independence and Objectivity(独立与客观)禁止接受可能影响独立判断的礼品/利益是同一原则的两面:前者强调\"披露\"、后者强调\"从源头上避免被利益冲突左右判断\"。"
+    },
+    {
+      "topic_id": "standard-3-duties-clients",
+      "note_zh": "VI(B) Priority of Transactions要求客户交易优先于个人交易,与III(B) Fair Dealing(公平交易)要求不得对客户区别对待、以及III(A) Loyalty, Prudence, and Care要求把客户利益放在首位,在\"不能利用信息或位置优势让自己占便宜\"这一点上逻辑相通。"
     }
   ]
 };

@@ -75,5 +75,25 @@ window.TOPIC_META = {
       "front_en": "Why does the investment profession need trust more than most industries?",
       "back_zh": "信息不对称 + 资产无形,客户无法直接监督受托人的行为"
     }
+  ],
+  "analogies_zh": [
+    {
+      "title_zh": "客户的信任就像把车钥匙交给代客泊车员",
+      "content_zh": "你把车交给素不相识的泊车员(valet),自己看不见他怎么开、开去哪儿——这正是\"信息不对称+资产无形\"的缩影:客户把毕生积蓄交给投资专业人士管理,却无法像盯着修车工换轮胎那样全程监督资金的每一步操作。正因如此,这个行业才必须靠一套共同的道德准则(a code of ethics)去弥合\"看不见\"带来的信任缺口,而不能仅靠事后追责。"
+    }
+  ],
+  "connections": [
+    {
+      "topic_id": "code-standards-intro",
+      "note_zh": "本主题解释了投资行业为什么需要道德准则(信任缺口需要被弥合),下一主题直接给出CFA协会《道德准则与职业行为准则》的正文内容——是从\"为什么需要\"到\"具体是什么\"的自然衔接。"
+    },
+    {
+      "topic_id": "standard-1-professionalism",
+      "note_zh": "本主题指出\"职业(profession)\"三要素之一是成员共同遵守准则,准则I(职业操守)开篇即要求会员维护职业声誉、恪守准则与法律,是对\"职业性\"要求的具体落实。"
+    },
+    {
+      "topic_id": "gips",
+      "note_zh": "GIPS通过统一的业绩披露标准解决投资行业的信息不对称问题,让客户能够信任并比较不同机构报告的投资业绩,呼应本主题\"信任是行业存在基础\"的核心逻辑。"
+    }
   ]
 };

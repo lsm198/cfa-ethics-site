@@ -47,5 +47,21 @@ window.TOPIC_META = {
       "front_en": "Implying \"as a CFA charterholder, my performance must be better\" — which standard?",
       "back_zh": "VII(B) Reference to CFA Institute, the CFA Designation, and the CFA Program"
     }
+  ],
+  "analogies_zh": [
+    {
+      "title_zh": "考后保密协议 + 简历如实写头衔",
+      "content_zh": "准则VII就像现实中两份常见的约定:一份是标准化考试(如驾照、托福)考后都要遵守的保密协议——考完不能在网上剧透“这次哪个知识点没考”,哪怕只是随口一句“还好没考虚拟语气”也算泄题(对应VII(A));另一份是简历/名片上如何表述职业资格——写“注册会计师(CPA)”如实说明身份没问题,但如果写成“因为我是CPA,所以我审计的报表肯定比别人准确”,就是把资格证书和业务能力优越性划等号,这种夸大宣传同样不被允许(对应VII(B))。"
+    }
+  ],
+  "connections": [
+    {
+      "topic_id": "standard-1-professionalism",
+      "note_zh": "准则I(D)品行(Misconduct)与本主题VII(A)都关注\"个人行为是否损害职业声誉与公众信心\"——VII(A)可视为该原则在\"CFA考试/项目场景\"下的具体细化;而VII(B)禁止夸大CFA头衔含义,也呼应准则I对诚实、不虚假陈述专业身份的一贯要求。"
+    },
+    {
+      "topic_id": "ethics-trust",
+      "note_zh": "CFA头衔之所以有价值,依赖公众相信它\"代表基于能力与道德操守的成就\"——这正是ethics-trust主题里\"信任是投资行业存在基础\"的具体体现:VII(A)保护考试/项目本身的诚信,VII(B)保护头衔对外传递信息的真实性,两者共同守护的正是这份公众信任。"
+    }
   ]
 };
